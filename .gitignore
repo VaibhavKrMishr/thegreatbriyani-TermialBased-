@@ -1,0 +1,20 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Project Specific Runtime Data
+cart.json
+biryani_data.json
+
+# OS Specific
+.DS_Store
+Thumbs.db

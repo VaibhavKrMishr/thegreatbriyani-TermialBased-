@@ -1,0 +1,17 @@
+{
+  "Chicken Biryani": {
+    "type": "Non-Veg",
+    "spice": 4,
+    "price": 300
+  },
+  "Mutton Biryani": {
+    "type": "non-veg",
+    "spice": 5,
+    "price": 350
+  },
+  "Egg Biryani": {
+    "type": "non-veg",
+    "spice": 3,
+    "price": 180
+  }
+}

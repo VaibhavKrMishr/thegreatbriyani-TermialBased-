@@ -1,0 +1,365 @@
+[
+    {
+        "id": 1,
+        "name": "Hyderabadi Chicken",
+        "type": "Non-Veg",
+        "ingredients": [
+            {
+                "item": "Rice (kg)",
+                "qty": 1.0,
+                "cost": 60
+            },
+            {
+                "item": "Chicken (kg)",
+                "qty": 1.0,
+                "cost": 240
+            },
+            {
+                "item": "Oil/Ghee (ml)",
+                "qty": 150,
+                "cost": 30
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 200,
+                "cost": 15
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 50,
+                "cost": 10
+            },
+            {
+                "item": "Yogurt (g)",
+                "qty": 200,
+                "cost": 20
+            },
+            {
+                "item": "Spices/Herbs",
+                "qty": 1,
+                "cost": 40
+            }
+        ],
+        "nutrients": {
+            "Calories": 3200,
+            "Protein (g)": 160,
+            "Fat (g)": 140,
+            "Carbs (g)": 310
+        },
+        "popularity": 50
+    },
+    {
+        "id": 2,
+        "name": "Lucknowi Mutton",
+        "type": "Non-Veg",
+        "ingredients": [
+            {
+                "item": "Rice (kg)",
+                "qty": 1.0,
+                "cost": 70
+            },
+            {
+                "item": "Mutton (kg)",
+                "qty": 1.0,
+                "cost": 400
+            },
+            {
+                "item": "Ghee (ml)",
+                "qty": 200,
+                "cost": 120
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 250,
+                "cost": 20
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 60,
+                "cost": 12
+            },
+            {
+                "item": "Yogurt (g)",
+                "qty": 150,
+                "cost": 15
+            },
+            {
+                "item": "Spices/Aromatics",
+                "qty": 1,
+                "cost": 50
+            }
+        ],
+        "nutrients": {
+            "Calories": 3400,
+            "Protein (g)": 120,
+            "Fat (g)": 180,
+            "Carbs (g)": 330
+        },
+        "popularity": 30
+    },
+    {
+        "id": 3,
+        "name": "Paneer Tikka Biryani",
+        "type": "Veg",
+        "ingredients": [
+            {
+                "item": "Rice (kg)",
+                "qty": 1.0,
+                "cost": 60
+            },
+            {
+                "item": "Paneer (kg)",
+                "qty": 0.5,
+                "cost": 150
+            },
+            {
+                "item": "Oil (ml)",
+                "qty": 100,
+                "cost": 20
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 150,
+                "cost": 12
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 40,
+                "cost": 8
+            },
+            {
+                "item": "Curd/Yogurt (g)",
+                "qty": 200,
+                "cost": 20
+            },
+            {
+                "item": "Spices",
+                "qty": 1,
+                "cost": 30
+            }
+        ],
+        "nutrients": {
+            "Calories": 2400,
+            "Protein (g)": 110,
+            "Fat (g)": 100,
+            "Carbs (g)": 290
+        },
+        "popularity": 20
+    },
+    {
+        "id": 4,
+        "name": "Kolkata Mutton Biryani",
+        "type": "Non-Veg",
+        "ingredients": [
+            {
+                "item": "Basmati Rice (kg)",
+                "qty": 1.0,
+                "cost": 70
+            },
+            {
+                "item": "Mutton (kg)",
+                "qty": 1.0,
+                "cost": 450
+            },
+            {
+                "item": "Potatoes (pcs)",
+                "qty": 2,
+                "cost": 20
+            },
+            {
+                "item": "Boiled Eggs (pcs)",
+                "qty": 1,
+                "cost": 10
+            },
+            {
+                "item": "Oil/Ghee (ml)",
+                "qty": 120,
+                "cost": 25
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 200,
+                "cost": 15
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 50,
+                "cost": 10
+            },
+            {
+                "item": "Kewra Water (ml)",
+                "qty": 5,
+                "cost": 15
+            },
+            {
+                "item": "Spices",
+                "qty": 1,
+                "cost": 40
+            }
+        ],
+        "nutrients": {
+            "Calories": 3100,
+            "Protein (g)": 145,
+            "Fat (g)": 130,
+            "Carbs (g)": 340
+        },
+        "popularity": 45
+    },
+    {
+        "id": 5,
+        "name": "Thalassery Chicken Biryani",
+        "type": "Non-Veg",
+        "ingredients": [
+            {
+                "item": "Khaima Rice (kg)",
+                "qty": 1.0,
+                "cost": 80
+            },
+            {
+                "item": "Chicken (kg)",
+                "qty": 1.0,
+                "cost": 220
+            },
+            {
+                "item": "Ghee (ml)",
+                "qty": 150,
+                "cost": 100
+            },
+            {
+                "item": "Coconut Oil (ml)",
+                "qty": 50,
+                "cost": 15
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 300,
+                "cost": 25
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 60,
+                "cost": 12
+            },
+            {
+                "item": "Cashews/Raisins",
+                "qty": 1,
+                "cost": 40
+            },
+            {
+                "item": "Spices/Herbs",
+                "qty": 1,
+                "cost": 30
+            }
+        ],
+        "nutrients": {
+            "Calories": 2900,
+            "Protein (g)": 135,
+            "Fat (g)": 145,
+            "Carbs (g)": 300
+        },
+        "popularity": 35
+    },
+    {
+        "id": 6,
+        "name": "Egg Dum Biryani",
+        "type": "Non-Veg",
+        "ingredients": [
+            {
+                "item": "Basmati Rice (kg)",
+                "qty": 1.0,
+                "cost": 65
+            },
+            {
+                "item": "Eggs (pcs)",
+                "qty": 4,
+                "cost": 28
+            },
+            {
+                "item": "Oil (ml)",
+                "qty": 80,
+                "cost": 15
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 150,
+                "cost": 12
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 40,
+                "cost": 8
+            },
+            {
+                "item": "Curd/Yogurt (g)",
+                "qty": 150,
+                "cost": 15
+            },
+            {
+                "item": "Spices/Onions",
+                "qty": 1,
+                "cost": 40
+            }
+        ],
+        "nutrients": {
+            "Calories": 2100,
+            "Protein (g)": 90,
+            "Fat (g)": 85,
+            "Carbs (g)": 250
+        },
+        "popularity": 25
+    },
+    {
+        "id": 7,
+        "name": "Mushroom Masala Biryani",
+        "type": "Veg",
+        "ingredients": [
+            {
+                "item": "Basmati Rice (kg)",
+                "qty": 1.0,
+                "cost": 65
+            },
+            {
+                "item": "Mushrooms (kg)",
+                "qty": 0.5,
+                "cost": 120
+            },
+            {
+                "item": "Oil/Butter (ml/g)",
+                "qty": 100,
+                "cost": 40
+            },
+            {
+                "item": "Onions (g)",
+                "qty": 150,
+                "cost": 12
+            },
+            {
+                "item": "Ginger-Garlic Paste (g)",
+                "qty": 40,
+                "cost": 8
+            },
+            {
+                "item": "Green Peas (kg)",
+                "qty": 0.2,
+                "cost": 30
+            },
+            {
+                "item": "Cream/Curd (kg)",
+                "qty": 0.1,
+                "cost": 35
+            },
+            {
+                "item": "Spices",
+                "qty": 1,
+                "cost": 30
+            }
+        ],
+        "nutrients": {
+            "Calories": 2000,
+            "Protein (g)": 50,
+            "Fat (g)": 75,
+            "Carbs (g)": 270
+        },
+        "popularity": 15
+    }
+]
