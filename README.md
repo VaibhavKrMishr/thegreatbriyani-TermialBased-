@@ -39,7 +39,7 @@ Experience 7 diverse regional and dietary-specific biryanis:
 ### Setup
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-url>
+   git@github.com:VaibhavKrMishr/thegreatbriyani-TermialBased-.git
    cd thegreatbriyaniTermialBasedProject
    ```
 
